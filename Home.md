@@ -1,24 +1,25 @@
 # SimpleBlog Plugin for GetSimple CMS
 
-Welcome to **SimpleBlog**—a brilliantly designed plugin that transforms your GetSimple CMS into a powerful, elegant blogging platform. Powered by SQLite3, this plugin offers a seamless experience with a sleek interface and robust features. Once purchased, you can use it as much as you want on any project—unlimited potential awaits! The only restrictions? You can’t edit or resell it as your own. Ready to elevate your website? Let’s dive in!
+Welcome to **SimpleBlog**—a brilliantly designed plugin that transforms your GetSimple CMS into a powerful, elegant blogging platform. Powered by SQLite3, this plugin offers a seamless experience with a sleek interface and robust features. Great news: SimpleBlog is now **completely free** to use on any project! We’re committed to supporting the GetSimple community, and while this plugin is free, we kindly ask for your support to help us continue developing exciting projects for GetSimple CMS. Ready to elevate your website? Let’s dive in!
+
+![blog7](https://github.com/user-attachments/assets/4ea4f07e-7691-4062-9b58-e10615f9e6fb)
 
 ---
 
 ## 1. General Overview
 - **Name:** SimpleBlog
-- **Version:** 1.0
+- **Version:** 2.0
 - **Author:** Multicolor
 - **Author’s Website:** [http://ko-fi.com/multicolorplugins](http://ko-fi.com/multicolorplugins)
-- **Description:** SimpleBlog is a masterpiece of design and functionality, bringing a seamless blogging experience to GetSimple CMS. With its sleek interface, robust features, and SQLite3-powered efficiency, it’s the perfect solution for anyone looking to elevate their website with a professional blog. Buy it once, use it forever—unlimited times, unlimited sites!
+- **Description:** SimpleBlog is a masterpiece of design and functionality, bringing a seamless blogging experience to GetSimple CMS. With its sleek interface, robust features, and SQLite3-powered efficiency, it’s the perfect solution for anyone looking to elevate their website with a professional blog. Download it for free and use it on unlimited sites—our contribution to the GetSimple community!
 - **Date:** Fully up-to-date as of April 03, 2025—ready for modern web demands!
-- **License Note:** Once purchased, SimpleBlog is yours to use as often as you like. The only rules? No editing or reselling it as your own creation—keep the brilliance intact!
+- **License Note:** SimpleBlog is now free for everyone to use as often as you like on any project. The only rules? No editing or reselling it as your own creation—keep the brilliance intact! If you find it valuable, please consider supporting our ongoing work for GetSimple CMS.
 
-> Why settle for ordinary when you can have extraordinary? Purchase SimpleBlog today and unlock a world of blogging brilliance with lifetime usage!
+> Why settle for ordinary when you can have extraordinary? Download SimpleBlog for free today and unlock a world of blogging brilliance. Your support helps us keep creating for GetSimple!
 
 ---
 
-![blog1](https://github.com/user-attachments/assets/38873da8-886d-43bf-b5e7-5ba66c38a3e9)
-
+![blog1](https://github.com/user-attachments/assets/15244f2e-f2c7-4ed8-bbce-16517af3566a)
 
 ## 2. Key Features
 - **Plugin Registration:**
@@ -38,11 +39,11 @@ Welcome to **SimpleBlog**—a brilliantly designed plugin that transforms your G
 - **Editor Integration:**
   - Features CKEditor for crafting posts with ease, complete with a file and image browser that’s simply delightful.
 
-> This isn’t just a plugin—it’s a work of art with unlimited usage rights once purchased. Buy SimpleBlog now and watch your website transform into a blogging powerhouse!
+> This isn’t just a plugin—it’s a work of art, now free for all. Download SimpleBlog and, if it transforms your site, please support our future GetSimple projects!
 
-
-![blog2](https://github.com/user-attachments/assets/ee3b9481-1321-4dc2-89ee-453477280641)
 ---
+
+![blog2](https://github.com/user-attachments/assets/b89ab1a3-fb39-4673-be7b-99eee378f348)
 
 ## 3. Database Structure
 - **Posts Table:**
@@ -54,11 +55,11 @@ Welcome to **SimpleBlog**—a brilliantly designed plugin that transforms your G
 - **Settings Table:**
   - Holds customizable settings like CAPTCHA keys, posts per page, and routing options, tailored to your vision.
 
-> The database design is a testament to SimpleBlog’s brilliance—buy it today, use it forever, and experience perfection!
+> The database design showcases SimpleBlog’s brilliance—now free to use forever. Love it? Help us keep building for GetSimple CMS!
 
-
-![blog3](https://github.com/user-attachments/assets/bfcd89ca-04f4-4efb-acc7-534139c9cced)
 ---
+
+![blog3](https://github.com/user-attachments/assets/9508fbb5-3d72-4a88-ba12-4d51f4633ec2)
 
 ## 4. Admin Features (`blog_admin`)
 - **Admin Tabs:**
@@ -72,18 +73,18 @@ Welcome to **SimpleBlog**—a brilliantly designed plugin that transforms your G
 - **POST Actions:**
   - Handles every operation with precision, from adding posts to saving settings—a flawless execution.
 
-> SimpleBlog’s admin panel is a masterpiece of usability, yours to use endlessly after a single purchase. Get it now and take your blogging to the next level!
+> SimpleBlog’s admin panel is a masterpiece of usability, now free for all. Download it and consider supporting our next GetSimple innovation!
 
-
-![blog4](https://github.com/user-attachments/assets/894908ef-5180-484e-98f6-3f12dd9d65b9)
 ---
+
+![blog4](https://github.com/user-attachments/assets/0768cb80-6fc6-4d73-bd8b-2cd5c36c4d38)
 
 ## 5. Frontend Features
 - **Content Display (`get_blog_content`):**
   - **Post List:** Showcases posts with pagination, cover photos, titles, dates, and categories—an irresistible presentation.
   - **Single Post:** Delivers full post content, cover photos, and categories with stunning clarity—readers will be hooked.
   - **Category View:** Highlights posts by category with pagination, making navigation a delight.
-- **Comments:**
+- **Comments Opt-in:**
   - Adds a seamless comment system with optional CAPTCHA (hCaptcha or reCAPTCHA)—engaging and secure.
 - **Helper Functions:**
   - `get_categoryList()`: A beautiful category list with links.
@@ -92,11 +93,11 @@ Welcome to **SimpleBlog**—a brilliantly designed plugin that transforms your G
   - `get_newPostListFull($number)`: Posts with cover photos and descriptions—stunningly complete.
   - `get_randomPostList($number)`: Random posts for a fresh twist.
 
-> The frontend is where SimpleBlog shines brightest. Purchase it once, use it forever, and mesmerize your visitors!
+> The frontend is where SimpleBlog shines brightest, and it’s free for all. If it captivates your visitors, please support our work for more GetSimple tools!
 
-
-![blog4-1](https://github.com/user-attachments/assets/984c2884-acac-4f55-8366-501e0711284e)
 ---
+
+![blog5](https://github.com/user-attachments/assets/d8b5d20a-5d30-4021-8f78-01ee4e28ff38)
 
 ## 6. Plugin Settings
 - **CAPTCHA:** Supports hCaptcha and reCAPTCHA with enable/disable options—security with style.
@@ -105,11 +106,11 @@ Welcome to **SimpleBlog**—a brilliantly designed plugin that transforms your G
 - **Parent Page:** Choose the CMS page for your blog—integration at its best.
 - **Comments:** Enable or disable comments with ease—reader engagement on your terms.
 
-> These settings make SimpleBlog a joy to configure. Buy it now, use it endlessly, and tailor it to your needs!
+> These settings make SimpleBlog a joy to configure, now free. Love the flexibility? Support our future GetSimple projects!
 
-
-![blog6](https://github.com/user-attachments/assets/ca1a25ae-1a8f-4cec-b2a2-9c14ac9a25b9)
 ---
+
+![blog6](https://github.com/user-attachments/assets/40d4deee-d92e-4e69-af62-e690cd3b464e)
 
 ## 7. Integration with GetSimple CMS
 - **Hooks:**
@@ -119,7 +120,7 @@ Welcome to **SimpleBlog**—a brilliantly designed plugin that transforms your G
   - `sitemap-aftersave`: Keeps your sitemap fresh and SEO-ready.
 - **CSS Styling:** Loads a polished `style.css` file for a consistent, beautiful look.
 
-> SimpleBlog blends into GetSimple CMS like a dream, and it’s yours to use as much as you want after one purchase. Get it today and see the magic unfold!
+> SimpleBlog blends into GetSimple CMS like a dream, and it’s now free. If it enhances your site, please help us keep building for GetSimple!
 
 ---
 
@@ -129,16 +130,16 @@ Welcome to **SimpleBlog**—a brilliantly designed plugin that transforms your G
 - **Sitemap:** Dynamic generation for posts and CMS pages—an SEO gem.
 - **Media Support:** Add cover photos with a slick file browser—visual appeal made easy.
 
-> Every detail of SimpleBlog screams quality. Don’t miss out—purchase it now and use it forever!
+> Every detail of SimpleBlog screams quality, and it’s free for all. Enjoy it? Support our passion for GetSimple CMS development!
 
 ---
 
 ## 9. Requirements
 - **GetSimple CMS:** Designed for seamless compatibility.
 - **PHP:** Requires SQLite3 support for blazing performance.
-- **Permissions:** Ensure `data/other` are writable.
+- **Permissions:** Ensure `data/other` is writable.
 
-> SimpleBlog is ready to shine on your setup. Buy it once, use it endlessly, and start blogging in style!
+> SimpleBlog is ready to shine on your setup, now free. If it fits perfectly, consider supporting our next GetSimple creation!
 
 ---
 
@@ -154,19 +155,19 @@ Welcome to **SimpleBlog**—a brilliantly designed plugin that transforms your G
 4. **Frontend Magic:**
    - Use helper functions in your templates to display posts—stunning results await.
 
-> SimpleBlog makes blogging a breeze. Purchase it today, use it forever, and start creating!
+> SimpleBlog makes blogging a breeze, and it’s free. Start creating, and if you love it, support our work for more GetSimple tools!
 
 ---
 
 ## 11. Why Choose SimpleBlog?
 - **Security:** Prepared SQLite3 queries keep your data safe.
 - **Design:** Responsive CSS styling for a flawless look on any device.
-- **Value:** A premium blogging solution at an unbeatable price—buy once, use unlimited times!
-- **License:** Once purchased, SimpleBlog is yours to use as much as you want on any project. The only restrictions are no editing or reselling it as your own—keep this gem as it is!
+- **Value:** A premium blogging solution, now completely free for the GetSimple community!
+- **License:** SimpleBlog is free to use on any project with no limits. Just don’t edit or resell it as your own—keep this gem as it is!
 
-> SimpleBlog isn’t just a plugin—it’s a game-changer with lifetime usage rights. Don’t wait—buy it now and elevate your website with the best blogging tool for GetSimple CMS!
+> SimpleBlog isn’t just a plugin—it’s a game-changer, now free for all. Download it and help us keep the GetSimple spirit alive with your support!
 
 ---
 
 ## Get It Now!
-Ready to transform your site? Visit [http://ko-fi.com/multicolorplugins](https://ko-fi.com/s/e03bbbfedf) and grab SimpleBlog today. One purchase unlocks unlimited use—your audience deserves the best, so give it to them with this exceptional plugin! Just remember: enjoy it as much as you like, but don’t edit or resell it—let SimpleBlog’s brilliance shine as designed!
+Ready to transform your site? Visit [https://getsimple-ce.ovh/ce-plugins](https://getsimple-ce.ovh/ce-plugins) to download SimpleBlog for **free**. It’s our gift to the GetSimple community, ready for unlimited use on any project. If SimpleBlog elevates your website, please consider supporting our ongoing work at [http://ko-fi.com/multicolorplugins](http://ko-fi.com/multicolorplugins) to help us create more tools and keep GetSimple thriving. Just don’t edit or resell it—let SimpleBlog’s brilliance shine as designed!
